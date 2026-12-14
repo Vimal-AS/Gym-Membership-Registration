@@ -1,0 +1,21 @@
+# Compiled binaries and build outputs
+bin/
+target/
+out/
+*.class
+*.jar
+*.war
+*.ear
+sources.txt
+
+# Native libraries and downloaded JavaFX SDK binaries
+*.dll
+*.so
+*.dylib
+lib/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

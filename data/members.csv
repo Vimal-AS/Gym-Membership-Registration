@@ -1,0 +1,10 @@
+memberId,fullName,age,gender,phone,email,plan,durationMonths,personalTraining,startDate,expiryDate,totalFee
+GYM-1001,Aarav Sharma,28,Male,9876543210,aarav.sharma@example.com,PREMIUM,12,true,2026-08-28,2027-08-28,19200.00
+GYM-1002,Priya Patel,24,Female,9823456781,priya.patel@example.com,STANDARD,6,false,2026-09-28,2027-03-28,5400.00
+GYM-1003,Rohan Verma,22,Male,9712345678,rohan.verma@example.com,BASIC,3,false,2026-10-13,2027-01-13,1425.00
+GYM-1004,Sneha Kulkarni,26,Female,9988776655,sneha.k@example.com,BASIC,1,false,2026-08-28,2026-09-28,500.00
+GYM-1005,Vikram Singh,34,Male,9123456789,vikram.singh@example.com,PREMIUM,6,true,2026-07-28,2027-01-28,10800.00
+GYM-1006,Ananya Roy,29,Female,9345678901,ananya.roy@example.com,STANDARD,3,true,2026-05-28,2026-08-28,4275.00
+GYM-1007,Kavya Iyer,21,Female,9456789012,kavya.iyer@example.com,STANDARD,12,false,2026-10-18,2027-10-18,9600.00
+GYM-1008,Devendra Joshi,45,Male,9567890123,devendra.j@example.com,BASIC,6,true,2026-09-28,2027-03-28,5400.00
+GYM-1009,Pugazhendhi,19,Male,9889766754,pugazh750@gmail.com,BASIC,1,false,2026-10-28,2026-11-28,500.00
